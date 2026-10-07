@@ -1,8 +1,6 @@
 # AI Chatbot Project  
 
-Welcome to my AI Chatbot project! This repository shows how a simple chatbot can evolve from a **rule-based bot** to a more **intelligent machine-learning-based bot** that understands user intent.  
-
----
+Welcome to my AI Chatbot project! This repository shows how a simple chatbot can evolve from a **rule-based bot** to a more **intelligent machine-learning-based bot** that understands user intent. 
 
 ## Week 1: Rule-Based Chatbot 
 
@@ -21,7 +19,7 @@ In Week 2, I upgraded the bot to **understand user intent** using machine learni
 
 - Uses `intents.json` to store **patterns** (user messages) and **responses** (bot replies).  
 - Makes the bot **more flexible** and able to handle different ways people ask the same thing.  
-- Code is in `chatbot/week2_chatbot.py`.  
+- Code is in `chatbot/week2_chatbot.py.  
 - `intents.json` is in the project root folder. 
 
 
@@ -34,6 +32,7 @@ In Week 2, I upgraded the bot to **understand user intent** using machine learni
    Hi 
    Thanks
    Bye
+   simple chatbot
 
 Example from `intents.json`:
 
